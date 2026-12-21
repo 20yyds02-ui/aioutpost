@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nimbusbay.ccwu.cc/sitemap.xml
